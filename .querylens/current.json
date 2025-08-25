@@ -1,0 +1,997 @@
+[
+  {
+    "sql": "SELECT * FROM users WHERE id = $1",
+    "params": [
+      502
+    ],
+    "duration": 94,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123662407,
+    "timestamp": 1756123662501,
+    "id": "mer2oq79mvaw6ekjc9",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 90,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:07:45.502Z"
+    ],
+    "duration": 38,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123665464,
+    "timestamp": 1756123665502,
+    "id": "mer2osimb2d3a2evspv",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [],
+      "score": 100,
+      "suggestions": []
+    }
+  },
+  {
+    "sql": "SELECT * FROM posts WHERE user_id = $1 ORDER BY created_at DESC",
+    "params": [
+      79
+    ],
+    "duration": 378,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 7,
+    "startTime": 1756123668126,
+    "timestamp": 1756123668504,
+    "id": "mer2ouu0x3ruvapjixp",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 90,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM users WHERE id = $1",
+    "params": [
+      634
+    ],
+    "duration": 173,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123671332,
+    "timestamp": 1756123671505,
+    "id": "mer2ox5d16705hnstll",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 90,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:07:54.507Z"
+    ],
+    "duration": 139,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123674368,
+    "timestamp": 1756123674507,
+    "id": "mer2ozgro7fua44sal",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [],
+      "score": 100,
+      "suggestions": []
+    }
+  },
+  {
+    "sql": "SELECT * FROM users WHERE id = $1",
+    "params": [
+      737
+    ],
+    "duration": 159,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123677349,
+    "timestamp": 1756123677508,
+    "id": "mer2p1s49vkl1yqsy4n",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 90,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:08:00.509Z"
+    ],
+    "duration": 113,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123680396,
+    "timestamp": 1756123680509,
+    "id": "mer2p43hbuf3rsy0pj",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [],
+      "score": 100,
+      "suggestions": []
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:08:03.510Z"
+    ],
+    "duration": 54,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123683456,
+    "timestamp": 1756123683510,
+    "id": "mer2p6eu766cfj82759",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:08:06.512Z"
+    ],
+    "duration": 58,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123686454,
+    "timestamp": 1756123686512,
+    "id": "mer2p8q80oslcw3xpm7",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "UPDATE users SET last_login = NOW() WHERE id = $1",
+    "params": [
+      445
+    ],
+    "duration": 154,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123689359,
+    "timestamp": 1756123689513,
+    "id": "mer2pb1lksloaj9uz9i",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [],
+      "score": 100,
+      "suggestions": []
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:08:12.514Z"
+    ],
+    "duration": 103,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123692411,
+    "timestamp": 1756123692514,
+    "id": "mer2pdcyoy84k8zo4wh",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM users WHERE id = $1",
+    "params": [
+      110
+    ],
+    "duration": 183,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123695331,
+    "timestamp": 1756123695514,
+    "id": "mer2pfoaias8qo7tpb",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 90,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:08:18.517Z"
+    ],
+    "duration": 122,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123698395,
+    "timestamp": 1756123698517,
+    "id": "mer2phzpw2u5uuyjf4",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM users WHERE id = $1",
+    "params": [
+      482
+    ],
+    "duration": 77,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123701441,
+    "timestamp": 1756123701518,
+    "id": "mer2pkb2zjvrkyy0ha",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Using SELECT * can be inefficient",
+        "Potential N+1 query detected"
+      ],
+      "score": 70,
+      "suggestions": [
+        "Consider selecting only needed columns",
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:08:24.518Z"
+    ],
+    "duration": 115,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123704403,
+    "timestamp": 1756123704518,
+    "id": "mer2pmmel37cp150ifb",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:08:27.519Z"
+    ],
+    "duration": 135,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123707384,
+    "timestamp": 1756123707519,
+    "id": "mer2poxrddoeomk0i7",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM posts WHERE user_id = $1 ORDER BY created_at DESC",
+    "params": [
+      70
+    ],
+    "duration": 734,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 2,
+    "startTime": 1756123709786,
+    "timestamp": 1756123710520,
+    "id": "mer2pr94pjqs0sv2kuo",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": true,
+      "warnings": [
+        "Slow query: 734ms (threshold: 500ms)",
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 60,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM posts WHERE user_id = $1 ORDER BY created_at DESC",
+    "params": [
+      41
+    ],
+    "duration": 757,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 2,
+    "startTime": 1756123712764,
+    "timestamp": 1756123713521,
+    "id": "mer2ptkhaswilvjh079",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": true,
+      "warnings": [
+        "Slow query: 757ms (threshold: 500ms)",
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 60,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM posts WHERE user_id = $1 ORDER BY created_at DESC",
+    "params": [
+      66
+    ],
+    "duration": 822,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 11,
+    "startTime": 1756123715700,
+    "timestamp": 1756123716522,
+    "id": "mer2pvvu7tov29to8e7",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": true,
+      "warnings": [
+        "Slow query: 822ms (threshold: 500ms)",
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 60,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM posts WHERE user_id = $1 ORDER BY created_at DESC",
+    "params": [
+      91
+    ],
+    "duration": 405,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 2,
+    "startTime": 1756123719118,
+    "timestamp": 1756123719523,
+    "id": "mer2py77pj2g6c7tn19",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Using SELECT * can be inefficient",
+        "Potential N+1 query detected"
+      ],
+      "score": 70,
+      "suggestions": [
+        "Consider selecting only needed columns",
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM posts WHERE user_id = $1 ORDER BY created_at DESC",
+    "params": [
+      68
+    ],
+    "duration": 611,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 9,
+    "startTime": 1756123721912,
+    "timestamp": 1756123722523,
+    "id": "mer2q0ijhfu17zkyn0j",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": true,
+      "warnings": [
+        "Slow query: 611ms (threshold: 500ms)",
+        "Using SELECT * can be inefficient",
+        "Potential N+1 query detected"
+      ],
+      "score": 40,
+      "suggestions": [
+        "Consider selecting only needed columns",
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "UPDATE users SET last_login = NOW() WHERE id = $1",
+    "params": [
+      956
+    ],
+    "duration": 156,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123725368,
+    "timestamp": 1756123725524,
+    "id": "mer2q2twlnjgv6g9x6",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [],
+      "score": 100,
+      "suggestions": []
+    }
+  },
+  {
+    "sql": "UPDATE users SET last_login = NOW() WHERE id = $1",
+    "params": [
+      711
+    ],
+    "duration": 162,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123728363,
+    "timestamp": 1756123728525,
+    "id": "mer2q5599uv4ciblk3r",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [],
+      "score": 100,
+      "suggestions": []
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:08:51.525Z"
+    ],
+    "duration": 77,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123731448,
+    "timestamp": 1756123731525,
+    "id": "mer2q7gl2gwht6dl83f",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [],
+      "score": 100,
+      "suggestions": []
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:08:54.526Z"
+    ],
+    "duration": 93,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123734433,
+    "timestamp": 1756123734526,
+    "id": "mer2q9ry7s3k1ee5wy7",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:08:57.527Z"
+    ],
+    "duration": 164,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123737363,
+    "timestamp": 1756123737527,
+    "id": "mer2qc3bhmq8xqaghof",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "UPDATE users SET last_login = NOW() WHERE id = $1",
+    "params": [
+      274
+    ],
+    "duration": 42,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123740486,
+    "timestamp": 1756123740528,
+    "id": "mer2qeeoh0ymnubexej",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [],
+      "score": 100,
+      "suggestions": []
+    }
+  },
+  {
+    "sql": "SELECT * FROM users WHERE id = $1",
+    "params": [
+      850
+    ],
+    "duration": 56,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123743473,
+    "timestamp": 1756123743529,
+    "id": "mer2qgq1vd99z857nm",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 90,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM posts WHERE user_id = $1 ORDER BY created_at DESC",
+    "params": [
+      24
+    ],
+    "duration": 631,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 0,
+    "startTime": 1756123745899,
+    "timestamp": 1756123746530,
+    "id": "mer2qj1e110qulxl8q5o",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": true,
+      "warnings": [
+        "Slow query: 631ms (threshold: 500ms)",
+        "Using SELECT * can be inefficient",
+        "Potential N+1 query detected"
+      ],
+      "score": 40,
+      "suggestions": [
+        "Consider selecting only needed columns",
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM big_table WHERE some_field LIKE $1",
+    "params": [
+      "%search%"
+    ],
+    "duration": 2858,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 97,
+    "startTime": 1756123746672,
+    "timestamp": 1756123749530,
+    "id": "mer2qlcqu39x3fhfgb",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": true,
+      "warnings": [
+        "Slow query: 2858ms (threshold: 500ms)",
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 60,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM users WHERE id = $1",
+    "params": [
+      226
+    ],
+    "duration": 267,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123752264,
+    "timestamp": 1756123752531,
+    "id": "mer2qno3ki9yc8j0ro9",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 90,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:09:15.532Z"
+    ],
+    "duration": 153,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123755379,
+    "timestamp": 1756123755532,
+    "id": "mer2qpzgqnuemskv35a",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:09:18.533Z"
+    ],
+    "duration": 126,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123758407,
+    "timestamp": 1756123758533,
+    "id": "mer2qsat3oqs4r90197",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "UPDATE users SET last_login = NOW() WHERE id = $1",
+    "params": [
+      930
+    ],
+    "duration": 30,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123761504,
+    "timestamp": 1756123761534,
+    "id": "mer2qum65ioi6oo7ce",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [],
+      "score": 100,
+      "suggestions": []
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:09:24.535Z"
+    ],
+    "duration": 107,
+    "type": "postgresql",
+    "success": false,
+    "rowCount": 0,
+    "error": "Connection timeout",
+    "startTime": 1756123764428,
+    "timestamp": 1756123764535,
+    "id": "mer2qwxjaxmqwsu3n0l",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM posts WHERE user_id = $1 ORDER BY created_at DESC",
+    "params": [
+      36
+    ],
+    "duration": 448,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 19,
+    "startTime": 1756123767088,
+    "timestamp": 1756123767536,
+    "id": "mer2qz8wabe04d4zt8d",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 90,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:09:30.537Z"
+    ],
+    "duration": 148,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123770389,
+    "timestamp": 1756123770537,
+    "id": "mer2r1k98nii61k75pe",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "UPDATE users SET last_login = NOW() WHERE id = $1",
+    "params": [
+      609
+    ],
+    "duration": 204,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123773334,
+    "timestamp": 1756123773539,
+    "id": "mer2r3vnv8h1s17a57o",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [],
+      "score": 100,
+      "suggestions": []
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:09:36.539Z"
+    ],
+    "duration": 113,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123776426,
+    "timestamp": 1756123776539,
+    "id": "mer2r66z97mzfik6q6t",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  },
+  {
+    "sql": "SELECT * FROM posts WHERE user_id = $1 ORDER BY created_at DESC",
+    "params": [
+      74
+    ],
+    "duration": 367,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 5,
+    "startTime": 1756123779173,
+    "timestamp": 1756123779540,
+    "id": "mer2r8icawo6ghlyhzg",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Using SELECT * can be inefficient"
+      ],
+      "score": 90,
+      "suggestions": [
+        "Consider selecting only needed columns"
+      ]
+    }
+  },
+  {
+    "sql": "INSERT INTO logs (user_id, action, timestamp) VALUES ($1, $2, $3)",
+    "params": [
+      123,
+      "login",
+      "2025-08-25T12:09:42.540Z"
+    ],
+    "duration": 129,
+    "type": "postgresql",
+    "success": true,
+    "rowCount": 1,
+    "startTime": 1756123782411,
+    "timestamp": 1756123782540,
+    "id": "mer2rato9jcvex7swja",
+    "sessionId": 1756123662497,
+    "analysis": {
+      "isSlowQuery": false,
+      "warnings": [
+        "Potential N+1 query detected"
+      ],
+      "score": 80,
+      "suggestions": [
+        "Consider using JOIN or batch queries"
+      ]
+    }
+  }
+]

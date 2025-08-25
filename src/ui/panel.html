@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QueryLens - Database Query Monitor</title>
+    <link rel="stylesheet" href="/panel.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <h1 class="title">
+                    <span class="logo">🔍</span>
+                    QueryLens
+                </h1>
+                <div class="status" id="status">
+                    <span class="status-indicator active"></span>
+                    <span>Monitoring Active</span>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-label">Total Items</span>
+                        <span class="stat-value" id="totalCount">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Traces</span>
+                        <span class="stat-value" id="traceCount">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Queries</span>
+                        <span class="stat-value" id="queryCount">0</span>
+                    </div>
+                </div>
+                <button class="btn btn-secondary" id="clearBtn">Clear All</button>
+                <button class="btn btn-primary" id="exportBtn">Export</button>
+            </div>
+        </header>
+
+        <!-- Filters -->
+        <div class="filters">
+            <input type="text" class="filter-input" id="searchInput" placeholder="Search queries and traces...">
+            <select class="filter-select" id="typeFilter">
+                <option value="">All Types</option>
+                <option value="trace">Traces</option>
+                <option value="query">Standalone Queries</option>
+            </select>
+            <select class="filter-select" id="statusFilter">
+                <option value="">All Status</option>
+                <option value="success">Success</option>
+                <option value="error">Error</option>
+            </select>
+            <input type="range" class="filter-range" id="durationFilter" min="0" max="5000" value="5000">
+            <span class="filter-label">Max Duration: <span id="durationLabel">5000ms</span></span>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="main-content">
+            <!-- Left Panel - List View -->
+            <div class="list-panel">
+                <div class="activity-list" id="activityList">
+                    <div class="empty-state">
+                        <div class="empty-icon">📊</div>
+                        <h3>No activity captured yet</h3>
+                        <p>Execute database queries or make HTTP requests to see them here.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Panel - Drawer -->
+            <div class="drawer" id="drawer">
+                <div class="drawer-header">
+                    <h3 id="drawerTitle">Select an item to view details</h3>
+                    <button class="drawer-close" id="drawerClose">×</button>
+                </div>
+                <div class="drawer-content">
+                    <div class="drawer-tabs">
+                        <button class="tab-btn active" id="detailsTab">Details</button>
+                        <button class="tab-btn" id="queryTab" style="display: none;">Query</button>
+                        <button class="tab-btn" id="traceTab" style="display: none;">Trace</button>
+                        <button class="tab-btn" id="responseTab" style="display: none;">Response</button>
+                    </div>
+                    <div class="drawer-body" id="drawerBody">
+                        <div class="welcome-message">
+                            <p>👈 Click on any item in the list to see detailed information here.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/panel.js"></script>
+</body>
+</html>

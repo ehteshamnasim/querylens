@@ -1,0 +1,33 @@
+{
+  "name": "querylens",
+  "version": "1.0.0",
+  "description": "Real-time database query monitoring for Node.js development",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "database",
+    "monitoring",
+    "postgres",
+    "prisma",
+    "sql",
+    "debug"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.16.3"
+  },
+  "peerDependencies": {
+    "prisma": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "prisma": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
